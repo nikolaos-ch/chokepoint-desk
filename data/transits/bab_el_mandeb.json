@@ -4,9 +4,9 @@
  "portwatch_id": "chokepoint4",
  "source": "IMF PortWatch, Daily Chokepoints Data (portwatch.imf.org)",
  "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0",
- "fetched_at": "2026-12-02T03:13:54Z",
+ "fetched_at": "2026-12-08T18:53:15Z",
  "offline": false,
- "last_data_date": "2026-11-29",
+ "last_data_date": "2026-12-06",
  "first_data_date": "2019-01-01",
  "missing_dates": [],
  "daily": [
@@ -34689,6 +34689,90 @@
     "tanker": 3
    },
    "ma7": 25.43
+  },
+  {
+   "date": "2026-11-30",
+   "total": 33,
+   "by_type": {
+    "container": 5,
+    "dry_bulk": 13,
+    "general_cargo": 3,
+    "roro": 1,
+    "tanker": 11
+   },
+   "ma7": 26.57
+  },
+  {
+   "date": "2026-12-01",
+   "total": 31,
+   "by_type": {
+    "container": 6,
+    "dry_bulk": 8,
+    "general_cargo": 6,
+    "roro": 0,
+    "tanker": 11
+   },
+   "ma7": 27.0
+  },
+  {
+   "date": "2026-12-02",
+   "total": 28,
+   "by_type": {
+    "container": 2,
+    "dry_bulk": 8,
+    "general_cargo": 4,
+    "roro": 3,
+    "tanker": 11
+   },
+   "ma7": 26.86
+  },
+  {
+   "date": "2026-12-03",
+   "total": 29,
+   "by_type": {
+    "container": 5,
+    "dry_bulk": 8,
+    "general_cargo": 7,
+    "roro": 1,
+    "tanker": 8
+   },
+   "ma7": 26.71
+  },
+  {
+   "date": "2026-12-04",
+   "total": 31,
+   "by_type": {
+    "container": 7,
+    "dry_bulk": 4,
+    "general_cargo": 5,
+    "roro": 2,
+    "tanker": 13
+   },
+   "ma7": 27.86
+  },
+  {
+   "date": "2026-12-05",
+   "total": 32,
+   "by_type": {
+    "container": 8,
+    "dry_bulk": 11,
+    "general_cargo": 1,
+    "roro": 4,
+    "tanker": 8
+   },
+   "ma7": 29.57
+  },
+  {
+   "date": "2026-12-06",
+   "total": 26,
+   "by_type": {
+    "container": 5,
+    "dry_bulk": 9,
+    "general_cargo": 4,
+    "roro": 1,
+    "tanker": 7
+   },
+   "ma7": 30.0
   }
  ]
 }
