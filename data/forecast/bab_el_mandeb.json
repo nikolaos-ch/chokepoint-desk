@@ -1,44 +1,16 @@
 {
   "strait": "bab_el_mandeb",
-  "issued_at": "2026-12-08T18:53:15Z",
-  "last_data_date": "2026-12-06",
+  "issued_at": "2026-12-15T17:32:00Z",
+  "last_data_date": "2026-12-13",
   "source": "IMF PortWatch, Daily Chokepoints Data (portwatch.imf.org)",
   "regime": "contested",
   "regime_reasons": [
-    "Bab el-Mandeb: 30.0 transits/day over the 7 days to 2026-12-06, 40% of the Jan-Oct 2023 average (before the Red Sea crisis) (74.6/day).",
+    "Bab el-Mandeb: 26.3 transits/day over the 7 days to 2026-12-13, 35% of the Jan-Oct 2023 average (before the Red Sea crisis) (74.6/day).",
     "Traffic is between 10% and 70% of normal, so ships are passing but many are staying away or rerouting.",
-    "Trend: the last 7 days are 15% above the 28 days before.",
-    "0 independently reported incident(s) in the 7 days to 2026-12-06."
+    "Trend: flat versus the 28 days before (within 15%).",
+    "0 independently reported incident(s) in the 7 days to 2026-12-13."
   ],
   "regime_history": [
-    {
-      "date": "2026-11-07",
-      "regime": "contested"
-    },
-    {
-      "date": "2026-11-08",
-      "regime": "contested"
-    },
-    {
-      "date": "2026-11-09",
-      "regime": "contested"
-    },
-    {
-      "date": "2026-11-10",
-      "regime": "contested"
-    },
-    {
-      "date": "2026-11-11",
-      "regime": "contested"
-    },
-    {
-      "date": "2026-11-12",
-      "regime": "contested"
-    },
-    {
-      "date": "2026-11-13",
-      "regime": "contested"
-    },
     {
       "date": "2026-11-14",
       "regime": "contested"
@@ -130,802 +102,830 @@
     {
       "date": "2026-12-06",
       "regime": "contested"
+    },
+    {
+      "date": "2026-12-07",
+      "regime": "contested"
+    },
+    {
+      "date": "2026-12-08",
+      "regime": "contested"
+    },
+    {
+      "date": "2026-12-09",
+      "regime": "contested"
+    },
+    {
+      "date": "2026-12-10",
+      "regime": "contested"
+    },
+    {
+      "date": "2026-12-11",
+      "regime": "contested"
+    },
+    {
+      "date": "2026-12-12",
+      "regime": "contested"
+    },
+    {
+      "date": "2026-12-13",
+      "regime": "contested"
     }
   ],
   "horizon_days": 7,
   "daily": [
     {
-      "date": "2026-12-07",
-      "p10": 22.7,
-      "p50": 30.0,
-      "p90": 37.4
+      "date": "2026-12-14",
+      "p10": 19.4,
+      "p50": 26.3,
+      "p90": 33.7
     },
     {
-      "date": "2026-12-08",
-      "p10": 22.7,
-      "p50": 30.0,
-      "p90": 37.4
+      "date": "2026-12-15",
+      "p10": 19.4,
+      "p50": 26.3,
+      "p90": 33.7
     },
     {
-      "date": "2026-12-09",
-      "p10": 22.7,
-      "p50": 30.0,
-      "p90": 37.4
+      "date": "2026-12-16",
+      "p10": 19.4,
+      "p50": 26.3,
+      "p90": 33.7
     },
     {
-      "date": "2026-12-10",
-      "p10": 22.7,
-      "p50": 30.0,
-      "p90": 37.4
+      "date": "2026-12-17",
+      "p10": 19.4,
+      "p50": 26.3,
+      "p90": 33.7
     },
     {
-      "date": "2026-12-11",
-      "p10": 22.7,
-      "p50": 30.0,
-      "p90": 37.4
+      "date": "2026-12-18",
+      "p10": 19.4,
+      "p50": 26.3,
+      "p90": 33.7
     },
     {
-      "date": "2026-12-12",
-      "p10": 22.7,
-      "p50": 30.0,
-      "p90": 37.4
+      "date": "2026-12-19",
+      "p10": 19.4,
+      "p50": 26.3,
+      "p90": 33.7
     },
     {
-      "date": "2026-12-13",
-      "p10": 22.7,
-      "p50": 30.0,
-      "p90": 37.4
+      "date": "2026-12-20",
+      "p10": 19.4,
+      "p50": 26.3,
+      "p90": 33.7
     }
   ],
   "weekly_total": {
-    "p10": 183.0,
-    "p50": 210.0,
-    "p90": 235.0
+    "p10": 162.0,
+    "p50": 184.0,
+    "p90": 209.0
   },
   "by_type": {
     "container": {
-      "p10": 27.0,
-      "p50": 38.0,
-      "p90": 48.5,
+      "p10": 29.5,
+      "p50": 40.0,
+      "p90": 50.5,
       "daily": [
         {
-          "date": "2026-12-07",
-          "p10": 2.0,
-          "p50": 5.4,
-          "p90": 8.8
+          "date": "2026-12-14",
+          "p10": 2.3,
+          "p50": 5.7,
+          "p90": 9.0
         },
         {
-          "date": "2026-12-08",
-          "p10": 2.0,
-          "p50": 5.4,
-          "p90": 8.8
+          "date": "2026-12-15",
+          "p10": 2.3,
+          "p50": 5.7,
+          "p90": 9.0
         },
         {
-          "date": "2026-12-09",
-          "p10": 2.0,
-          "p50": 5.4,
-          "p90": 8.8
+          "date": "2026-12-16",
+          "p10": 2.3,
+          "p50": 5.7,
+          "p90": 9.0
         },
         {
-          "date": "2026-12-10",
-          "p10": 2.0,
-          "p50": 5.4,
-          "p90": 8.8
+          "date": "2026-12-17",
+          "p10": 2.3,
+          "p50": 5.7,
+          "p90": 9.0
         },
         {
-          "date": "2026-12-11",
-          "p10": 2.0,
-          "p50": 5.4,
-          "p90": 8.8
+          "date": "2026-12-18",
+          "p10": 2.3,
+          "p50": 5.7,
+          "p90": 9.0
         },
         {
-          "date": "2026-12-12",
-          "p10": 2.0,
-          "p50": 5.4,
-          "p90": 8.8
+          "date": "2026-12-19",
+          "p10": 2.3,
+          "p50": 5.7,
+          "p90": 9.0
         },
         {
-          "date": "2026-12-13",
-          "p10": 2.0,
-          "p50": 5.4,
-          "p90": 8.8
+          "date": "2026-12-20",
+          "p10": 2.3,
+          "p50": 5.7,
+          "p90": 9.0
         }
       ],
       "method": "naive_baseline",
       "backtest": {
-        "mae_model": 1.873,
-        "mae_naive": 1.894,
-        "coverage_80": 0.766,
+        "mae_model": 1.846,
+        "mae_naive": 1.867,
+        "coverage_80": 0.779,
         "window": {
-          "start": "2026-08-31",
-          "end": "2026-11-29"
+          "start": "2026-09-07",
+          "end": "2026-12-06"
         },
         "method_used": "naive_baseline",
         "naive_kind": "naive_ma7",
         "outcome": "no_meaningful_difference",
         "gain": 0.021,
         "gain_ci95": [
-          -0.072,
-          0.107
-        ],
-        "rule": "model shown only if the whole 95% CIs of (naive MAE - model MAE) and of (naive CRPS - model CRPS) are above 0, and the out-of-sample check confirms it",
-        "model_kind": "count_glm",
-        "half_life_days": 112,
-        "forecast_points": 637,
-        "crps_model": 1.338,
-        "crps_naive": 1.405,
-        "crps_gain": 0.068,
-        "crps_gain_ci95": [
-          0.014,
-          0.128
-        ],
-        "log_score_model": 2.277,
-        "coverage_80_model": 0.84,
-        "coverage_80_naive": 0.766,
-        "count_model": {
-          "family": "poisson",
-          "alpha": 0.0,
-          "dispersion_z": 1.1973328499915363,
-          "train_rows": 2534,
-          "train_weight_half_life_days": 112,
-          "coefficients": {
-            "intercept": 0.3647,
-            "level": 0.8973,
-            "trend": 0.7202,
-            "dow_mon": 0.0144,
-            "dow_tue": -0.0611,
-            "dow_wed": -0.0643,
-            "dow_thu": -0.0342,
-            "dow_fri": -0.0485,
-            "dow_sat": -0.0806,
-            "regime_contested": -0.0,
-            "regime_closed": 0.0,
-            "incidents_7d": 0.0
-          },
-          "share": 0.2024
-        },
-        "models_compared": {
-          "count_model": {
-            "mae": 1.873,
-            "coverage_80": 0.84,
-            "crps": 1.338
-          },
-          "naive_ma7": {
-            "mae": 1.894,
-            "coverage_80": 0.766
-          },
-          "naive_last": {
-            "mae": 2.658,
-            "coverage_80": 0.823
-          },
-          "ewma": {
-            "mae": 1.852,
-            "coverage_80": 0.758,
-            "crps": 1.376,
-            "half_life_days": 10
-          }
-        },
-        "out_of_sample_check": {
-          "tuned_on": {
-            "start": "2026-02-18",
-            "end": "2026-05-19"
-          },
-          "chosen_on": {
-            "start": "2026-05-26",
-            "end": "2026-08-24"
-          },
-          "scored_on": {
-            "start": "2026-08-31",
-            "end": "2026-11-29"
-          },
-          "chose": "naive_baseline",
-          "outcome_then": "no_meaningful_difference",
-          "gain_then": 0.047,
-          "gain_ci95_then": [
-            -0.0,
-            0.075
-          ],
-          "mae_of_choice": 1.894,
-          "mae_naive": 1.894,
-          "coverage_80_of_choice": 0.766
-        },
-        "verdict": "No meaningful difference between the count model and the naive ma7 baseline over 2026-08-31 to 2026-11-29 (gain +0.02 transits/day, 95% CI -0.07 to +0.11); the simpler baseline is shown. Out-of-sample check: the same rule applied one quarter earlier chose the naive baseline, which then had MAE 1.89 vs 1.89 for naive on the most recent window."
-      }
-    },
-    "dry_bulk": {
-      "p10": 47.5,
-      "p50": 61.0,
-      "p90": 74.0,
-      "daily": [
-        {
-          "date": "2026-12-07",
-          "p10": 5.4,
-          "p50": 8.7,
-          "p90": 12.7
-        },
-        {
-          "date": "2026-12-08",
-          "p10": 5.4,
-          "p50": 8.7,
-          "p90": 12.7
-        },
-        {
-          "date": "2026-12-09",
-          "p10": 5.4,
-          "p50": 8.7,
-          "p90": 12.7
-        },
-        {
-          "date": "2026-12-10",
-          "p10": 5.4,
-          "p50": 8.7,
-          "p90": 12.7
-        },
-        {
-          "date": "2026-12-11",
-          "p10": 5.4,
-          "p50": 8.7,
-          "p90": 12.7
-        },
-        {
-          "date": "2026-12-12",
-          "p10": 5.4,
-          "p50": 8.7,
-          "p90": 12.7
-        },
-        {
-          "date": "2026-12-13",
-          "p10": 5.4,
-          "p50": 8.7,
-          "p90": 12.7
-        }
-      ],
-      "method": "naive_baseline",
-      "backtest": {
-        "mae_model": 2.192,
-        "mae_naive": 2.218,
-        "coverage_80": 0.805,
-        "window": {
-          "start": "2026-08-31",
-          "end": "2026-11-29"
-        },
-        "method_used": "naive_baseline",
-        "naive_kind": "naive_ma7",
-        "outcome": "no_meaningful_difference",
-        "gain": 0.026,
-        "gain_ci95": [
-          -0.086,
+          -0.07,
           0.097
         ],
         "rule": "model shown only if the whole 95% CIs of (naive MAE - model MAE) and of (naive CRPS - model CRPS) are above 0, and the out-of-sample check confirms it",
         "model_kind": "count_glm",
         "half_life_days": 112,
         "forecast_points": 637,
-        "crps_model": 1.538,
-        "crps_naive": 1.597,
-        "crps_gain": 0.059,
+        "crps_model": 1.308,
+        "crps_naive": 1.378,
+        "crps_gain": 0.07,
         "crps_gain_ci95": [
-          -0.002,
-          0.104
+          0.015,
+          0.127
         ],
-        "log_score_model": 2.41,
-        "coverage_80_model": 0.903,
-        "coverage_80_naive": 0.805,
+        "log_score_model": 2.258,
+        "coverage_80_model": 0.854,
+        "coverage_80_naive": 0.779,
         "count_model": {
           "family": "poisson",
           "alpha": 0.0,
-          "dispersion_z": 1.1973328499915363,
+          "dispersion_z": 0.9251223658134056,
           "train_rows": 2534,
           "train_weight_half_life_days": 112,
           "coefficients": {
-            "intercept": 0.3647,
-            "level": 0.8973,
-            "trend": 0.7202,
-            "dow_mon": 0.0144,
-            "dow_tue": -0.0611,
-            "dow_wed": -0.0643,
-            "dow_thu": -0.0342,
-            "dow_fri": -0.0485,
-            "dow_sat": -0.0806,
-            "regime_contested": -0.0,
+            "intercept": 0.2933,
+            "level": 0.9159,
+            "trend": 0.7636,
+            "dow_mon": 0.0243,
+            "dow_tue": -0.0551,
+            "dow_wed": -0.0546,
+            "dow_thu": -0.0297,
+            "dow_fri": -0.0539,
+            "dow_sat": -0.06,
+            "regime_contested": 0.0,
             "regime_closed": 0.0,
             "incidents_7d": 0.0
           },
-          "share": 0.299
+          "share": 0.2126
         },
         "models_compared": {
           "count_model": {
-            "mae": 2.192,
-            "coverage_80": 0.903,
-            "crps": 1.538
+            "mae": 1.846,
+            "coverage_80": 0.854,
+            "crps": 1.308
           },
           "naive_ma7": {
-            "mae": 2.218,
-            "coverage_80": 0.805
+            "mae": 1.867,
+            "coverage_80": 0.779
           },
           "naive_last": {
-            "mae": 2.992,
-            "coverage_80": 0.854
+            "mae": 2.641,
+            "coverage_80": 0.832
           },
           "ewma": {
-            "mae": 2.313,
-            "coverage_80": 0.797,
-            "crps": 1.564,
-            "half_life_days": 28
-          }
-        },
-        "out_of_sample_check": {
-          "tuned_on": {
-            "start": "2026-02-18",
-            "end": "2026-05-19"
-          },
-          "chosen_on": {
-            "start": "2026-05-26",
-            "end": "2026-08-24"
-          },
-          "scored_on": {
-            "start": "2026-08-31",
-            "end": "2026-11-29"
-          },
-          "chose": "naive_baseline",
-          "outcome_then": "no_meaningful_difference",
-          "gain_then": 0.087,
-          "gain_ci95_then": [
-            -0.301,
-            0.439
-          ],
-          "mae_of_choice": 2.218,
-          "mae_naive": 2.218,
-          "coverage_80_of_choice": 0.805
-        },
-        "verdict": "No meaningful difference between the count model and the naive ma7 baseline over 2026-08-31 to 2026-11-29 (gain +0.03 transits/day, 95% CI -0.09 to +0.10); the simpler baseline is shown. Out-of-sample check: the same rule applied one quarter earlier chose the naive baseline, which then had MAE 2.22 vs 2.22 for naive on the most recent window."
-      }
-    },
-    "general_cargo": {
-      "p10": 18.5,
-      "p50": 30.0,
-      "p90": 39.0,
-      "daily": [
-        {
-          "date": "2026-12-07",
-          "p10": 1.0,
-          "p50": 4.3,
-          "p90": 7.7
-        },
-        {
-          "date": "2026-12-08",
-          "p10": 1.0,
-          "p50": 4.3,
-          "p90": 7.7
-        },
-        {
-          "date": "2026-12-09",
-          "p10": 1.0,
-          "p50": 4.3,
-          "p90": 7.7
-        },
-        {
-          "date": "2026-12-10",
-          "p10": 1.0,
-          "p50": 4.3,
-          "p90": 7.7
-        },
-        {
-          "date": "2026-12-11",
-          "p10": 1.0,
-          "p50": 4.3,
-          "p90": 7.7
-        },
-        {
-          "date": "2026-12-12",
-          "p10": 1.0,
-          "p50": 4.3,
-          "p90": 7.7
-        },
-        {
-          "date": "2026-12-13",
-          "p10": 1.0,
-          "p50": 4.3,
-          "p90": 7.7
-        }
-      ],
-      "method": "naive_baseline",
-      "backtest": {
-        "mae_model": 1.813,
-        "mae_naive": 1.903,
-        "coverage_80": 0.769,
-        "window": {
-          "start": "2026-08-31",
-          "end": "2026-11-29"
-        },
-        "method_used": "naive_baseline",
-        "naive_kind": "naive_ma7",
-        "outcome": "no_meaningful_difference",
-        "gain": 0.09,
-        "gain_ci95": [
-          -0.012,
-          0.195
-        ],
-        "rule": "model shown only if the whole 95% CIs of (naive MAE - model MAE) and of (naive CRPS - model CRPS) are above 0, and the out-of-sample check confirms it",
-        "model_kind": "count_glm",
-        "half_life_days": 112,
-        "forecast_points": 637,
-        "crps_model": 1.263,
-        "crps_naive": 1.375,
-        "crps_gain": 0.112,
-        "crps_gain_ci95": [
-          0.057,
-          0.176
-        ],
-        "log_score_model": 2.225,
-        "coverage_80_model": 0.808,
-        "coverage_80_naive": 0.769,
-        "count_model": {
-          "family": "poisson",
-          "alpha": 0.0,
-          "dispersion_z": 1.1973328499915363,
-          "train_rows": 2534,
-          "train_weight_half_life_days": 112,
-          "coefficients": {
-            "intercept": 0.3647,
-            "level": 0.8973,
-            "trend": 0.7202,
-            "dow_mon": 0.0144,
-            "dow_tue": -0.0611,
-            "dow_wed": -0.0643,
-            "dow_thu": -0.0342,
-            "dow_fri": -0.0485,
-            "dow_sat": -0.0806,
-            "regime_contested": -0.0,
-            "regime_closed": 0.0,
-            "incidents_7d": 0.0
-          },
-          "share": 0.1362
-        },
-        "models_compared": {
-          "count_model": {
-            "mae": 1.813,
-            "coverage_80": 0.808,
-            "crps": 1.263
-          },
-          "naive_ma7": {
-            "mae": 1.903,
-            "coverage_80": 0.769
-          },
-          "naive_last": {
-            "mae": 2.549,
-            "coverage_80": 0.838
-          },
-          "ewma": {
-            "mae": 1.799,
-            "coverage_80": 0.765,
-            "crps": 1.288,
+            "mae": 1.828,
+            "coverage_80": 0.771,
+            "crps": 1.35,
             "half_life_days": 10
           }
         },
         "out_of_sample_check": {
           "tuned_on": {
-            "start": "2026-02-18",
-            "end": "2026-05-19"
+            "start": "2026-02-25",
+            "end": "2026-05-26"
           },
           "chosen_on": {
-            "start": "2026-05-26",
-            "end": "2026-08-24"
+            "start": "2026-06-02",
+            "end": "2026-08-31"
           },
           "scored_on": {
-            "start": "2026-08-31",
-            "end": "2026-11-29"
+            "start": "2026-09-07",
+            "end": "2026-12-06"
           },
-          "chose": "model",
-          "outcome_then": "model_clearly_better",
-          "gain_then": 0.137,
+          "chose": "naive_baseline",
+          "outcome_then": "no_meaningful_difference",
+          "gain_then": 0.042,
           "gain_ci95_then": [
-            0.068,
-            0.23
+            -0.005,
+            0.072
           ],
-          "mae_of_choice": 1.813,
-          "mae_naive": 1.903,
-          "coverage_80_of_choice": 0.808
+          "mae_of_choice": 1.867,
+          "mae_naive": 1.867,
+          "coverage_80_of_choice": 0.779
         },
-        "verdict": "No meaningful difference between the count model and the naive ma7 baseline over 2026-08-31 to 2026-11-29 (gain +0.09 transits/day, 95% CI -0.01 to +0.20); the simpler baseline is shown. Out-of-sample check: the same rule applied one quarter earlier chose the model, which then had MAE 1.81 vs 1.90 for naive on the most recent window."
+        "verdict": "No meaningful difference between the count model and the naive ma7 baseline over 2026-09-07 to 2026-12-06 (gain +0.02 transits/day, 95% CI -0.07 to +0.10); the simpler baseline is shown. Out-of-sample check: the same rule applied one quarter earlier chose the naive baseline, which then had MAE 1.87 vs 1.87 for naive on the most recent window."
       }
     },
-    "roro": {
-      "p10": 4.0,
-      "p50": 8.0,
-      "p90": 12.0,
+    "dry_bulk": {
+      "p10": 35.5,
+      "p50": 47.0,
+      "p90": 60.0,
       "daily": [
         {
-          "date": "2026-12-07",
-          "p10": 0.0,
-          "p50": 1.0,
-          "p90": 3.0
+          "date": "2026-12-14",
+          "p10": 3.3,
+          "p50": 6.7,
+          "p90": 10.7
         },
         {
-          "date": "2026-12-08",
-          "p10": 0.0,
-          "p50": 1.0,
-          "p90": 3.0
+          "date": "2026-12-15",
+          "p10": 3.3,
+          "p50": 6.7,
+          "p90": 10.7
         },
         {
-          "date": "2026-12-09",
-          "p10": 0.0,
-          "p50": 1.0,
-          "p90": 3.0
+          "date": "2026-12-16",
+          "p10": 3.3,
+          "p50": 6.7,
+          "p90": 10.7
         },
         {
-          "date": "2026-12-10",
-          "p10": 0.0,
-          "p50": 1.0,
-          "p90": 3.0
+          "date": "2026-12-17",
+          "p10": 3.3,
+          "p50": 6.7,
+          "p90": 10.7
         },
         {
-          "date": "2026-12-11",
-          "p10": 0.0,
-          "p50": 1.0,
-          "p90": 3.0
+          "date": "2026-12-18",
+          "p10": 3.3,
+          "p50": 6.7,
+          "p90": 10.7
         },
         {
-          "date": "2026-12-12",
-          "p10": 0.0,
-          "p50": 1.0,
-          "p90": 2.0
+          "date": "2026-12-19",
+          "p10": 3.3,
+          "p50": 6.7,
+          "p90": 10.7
         },
         {
-          "date": "2026-12-13",
-          "p10": 0.0,
-          "p50": 1.0,
-          "p90": 3.0
+          "date": "2026-12-20",
+          "p10": 3.3,
+          "p50": 6.7,
+          "p90": 10.7
         }
       ],
-      "method": "model",
+      "method": "naive_baseline",
       "backtest": {
-        "mae_model": 0.851,
-        "mae_naive": 0.945,
-        "coverage_80": 0.945,
+        "mae_model": 2.206,
+        "mae_naive": 2.21,
+        "coverage_80": 0.794,
         "window": {
-          "start": "2026-08-31",
-          "end": "2026-11-29"
+          "start": "2026-09-07",
+          "end": "2026-12-06"
         },
-        "method_used": "model",
+        "method_used": "naive_baseline",
         "naive_kind": "naive_ma7",
-        "outcome": "model_clearly_better",
-        "gain": 0.094,
+        "outcome": "no_meaningful_difference",
+        "gain": 0.005,
         "gain_ci95": [
-          0.042,
-          0.164
+          -0.092,
+          0.08
         ],
         "rule": "model shown only if the whole 95% CIs of (naive MAE - model MAE) and of (naive CRPS - model CRPS) are above 0, and the out-of-sample check confirms it",
         "model_kind": "count_glm",
         "half_life_days": 112,
         "forecast_points": 637,
-        "crps_model": 0.603,
-        "crps_naive": 0.652,
+        "crps_model": 1.535,
+        "crps_naive": 1.584,
         "crps_gain": 0.049,
         "crps_gain_ci95": [
-          0.019,
-          0.091
+          -0.004,
+          0.107
         ],
-        "log_score_model": 1.444,
-        "coverage_80_model": 0.945,
-        "coverage_80_naive": 0.818,
+        "log_score_model": 2.406,
+        "coverage_80_model": 0.895,
+        "coverage_80_naive": 0.794,
         "count_model": {
           "family": "poisson",
           "alpha": 0.0,
-          "dispersion_z": 1.1973328499915363,
+          "dispersion_z": 0.9251223658134056,
           "train_rows": 2534,
           "train_weight_half_life_days": 112,
           "coefficients": {
-            "intercept": 0.3647,
-            "level": 0.8973,
-            "trend": 0.7202,
-            "dow_mon": 0.0144,
-            "dow_tue": -0.0611,
-            "dow_wed": -0.0643,
-            "dow_thu": -0.0342,
-            "dow_fri": -0.0485,
-            "dow_sat": -0.0806,
-            "regime_contested": -0.0,
+            "intercept": 0.2933,
+            "level": 0.9159,
+            "trend": 0.7636,
+            "dow_mon": 0.0243,
+            "dow_tue": -0.0551,
+            "dow_wed": -0.0546,
+            "dow_thu": -0.0297,
+            "dow_fri": -0.0539,
+            "dow_sat": -0.06,
+            "regime_contested": 0.0,
             "regime_closed": 0.0,
             "incidents_7d": 0.0
           },
-          "share": 0.0411
+          "share": 0.2829
         },
         "models_compared": {
           "count_model": {
-            "mae": 0.851,
-            "coverage_80": 0.945,
-            "crps": 0.603
+            "mae": 2.206,
+            "coverage_80": 0.895,
+            "crps": 1.535
           },
           "naive_ma7": {
-            "mae": 0.945,
-            "coverage_80": 0.818
+            "mae": 2.21,
+            "coverage_80": 0.794
           },
           "naive_last": {
-            "mae": 1.203,
-            "coverage_80": 0.912
+            "mae": 3.011,
+            "coverage_80": 0.854
           },
           "ewma": {
-            "mae": 0.922,
-            "coverage_80": 0.826,
-            "crps": 0.611,
+            "mae": 2.203,
+            "coverage_80": 0.797,
+            "crps": 1.569,
+            "half_life_days": 7
+          }
+        },
+        "out_of_sample_check": {
+          "tuned_on": {
+            "start": "2026-02-25",
+            "end": "2026-05-26"
+          },
+          "chosen_on": {
+            "start": "2026-06-02",
+            "end": "2026-08-31"
+          },
+          "scored_on": {
+            "start": "2026-09-07",
+            "end": "2026-12-06"
+          },
+          "chose": "naive_baseline",
+          "outcome_then": "no_meaningful_difference",
+          "gain_then": 0.1,
+          "gain_ci95_then": [
+            -0.273,
+            0.432
+          ],
+          "mae_of_choice": 2.21,
+          "mae_naive": 2.21,
+          "coverage_80_of_choice": 0.794
+        },
+        "verdict": "No meaningful difference between the count model and the naive ma7 baseline over 2026-09-07 to 2026-12-06 (gain +0.00 transits/day, 95% CI -0.09 to +0.08); the simpler baseline is shown. Out-of-sample check: the same rule applied one quarter earlier chose the naive baseline, which then had MAE 2.21 vs 2.21 for naive on the most recent window."
+      }
+    },
+    "general_cargo": {
+      "p10": 25.5,
+      "p50": 36.0,
+      "p90": 46.5,
+      "daily": [
+        {
+          "date": "2026-12-14",
+          "p10": 2.1,
+          "p50": 5.1,
+          "p90": 8.6
+        },
+        {
+          "date": "2026-12-15",
+          "p10": 2.1,
+          "p50": 5.1,
+          "p90": 8.6
+        },
+        {
+          "date": "2026-12-16",
+          "p10": 2.1,
+          "p50": 5.1,
+          "p90": 8.6
+        },
+        {
+          "date": "2026-12-17",
+          "p10": 2.1,
+          "p50": 5.1,
+          "p90": 8.6
+        },
+        {
+          "date": "2026-12-18",
+          "p10": 2.1,
+          "p50": 5.1,
+          "p90": 8.6
+        },
+        {
+          "date": "2026-12-19",
+          "p10": 2.1,
+          "p50": 5.1,
+          "p90": 8.6
+        },
+        {
+          "date": "2026-12-20",
+          "p10": 2.1,
+          "p50": 5.1,
+          "p90": 8.6
+        }
+      ],
+      "method": "naive_baseline",
+      "backtest": {
+        "mae_model": 1.834,
+        "mae_naive": 1.903,
+        "coverage_80": 0.772,
+        "window": {
+          "start": "2026-09-07",
+          "end": "2026-12-06"
+        },
+        "method_used": "naive_baseline",
+        "naive_kind": "naive_ma7",
+        "outcome": "no_meaningful_difference",
+        "gain": 0.07,
+        "gain_ci95": [
+          -0.017,
+          0.191
+        ],
+        "rule": "model shown only if the whole 95% CIs of (naive MAE - model MAE) and of (naive CRPS - model CRPS) are above 0, and the out-of-sample check confirms it",
+        "model_kind": "count_glm",
+        "half_life_days": 112,
+        "forecast_points": 637,
+        "crps_model": 1.273,
+        "crps_naive": 1.385,
+        "crps_gain": 0.113,
+        "crps_gain_ci95": [
+          0.061,
+          0.176
+        ],
+        "log_score_model": 2.237,
+        "coverage_80_model": 0.812,
+        "coverage_80_naive": 0.772,
+        "count_model": {
+          "family": "poisson",
+          "alpha": 0.0,
+          "dispersion_z": 0.9251223658134056,
+          "train_rows": 2534,
+          "train_weight_half_life_days": 112,
+          "coefficients": {
+            "intercept": 0.2933,
+            "level": 0.9159,
+            "trend": 0.7636,
+            "dow_mon": 0.0243,
+            "dow_tue": -0.0551,
+            "dow_wed": -0.0546,
+            "dow_thu": -0.0297,
+            "dow_fri": -0.0539,
+            "dow_sat": -0.06,
+            "regime_contested": 0.0,
+            "regime_closed": 0.0,
+            "incidents_7d": 0.0
+          },
+          "share": 0.1546
+        },
+        "models_compared": {
+          "count_model": {
+            "mae": 1.834,
+            "coverage_80": 0.812,
+            "crps": 1.273
+          },
+          "naive_ma7": {
+            "mae": 1.903,
+            "coverage_80": 0.772
+          },
+          "naive_last": {
+            "mae": 2.542,
+            "coverage_80": 0.838
+          },
+          "ewma": {
+            "mae": 1.802,
+            "coverage_80": 0.769,
+            "crps": 1.3,
+            "half_life_days": 10
+          }
+        },
+        "out_of_sample_check": {
+          "tuned_on": {
+            "start": "2026-02-25",
+            "end": "2026-05-26"
+          },
+          "chosen_on": {
+            "start": "2026-06-02",
+            "end": "2026-08-31"
+          },
+          "scored_on": {
+            "start": "2026-09-07",
+            "end": "2026-12-06"
+          },
+          "chose": "model",
+          "outcome_then": "model_clearly_better",
+          "gain_then": 0.117,
+          "gain_ci95_then": [
+            0.047,
+            0.206
+          ],
+          "mae_of_choice": 1.834,
+          "mae_naive": 1.903,
+          "coverage_80_of_choice": 0.812
+        },
+        "verdict": "No meaningful difference between the count model and the naive ma7 baseline over 2026-09-07 to 2026-12-06 (gain +0.07 transits/day, 95% CI -0.02 to +0.19); the simpler baseline is shown. Out-of-sample check: the same rule applied one quarter earlier chose the model, which then had MAE 1.83 vs 1.90 for naive on the most recent window."
+      }
+    },
+    "roro": {
+      "p10": 11.0,
+      "p50": 14.0,
+      "p90": 18.5,
+      "daily": [
+        {
+          "date": "2026-12-14",
+          "p10": 0.9,
+          "p50": 2.0,
+          "p90": 3.3
+        },
+        {
+          "date": "2026-12-15",
+          "p10": 0.9,
+          "p50": 2.0,
+          "p90": 3.3
+        },
+        {
+          "date": "2026-12-16",
+          "p10": 0.9,
+          "p50": 2.0,
+          "p90": 3.3
+        },
+        {
+          "date": "2026-12-17",
+          "p10": 0.9,
+          "p50": 2.0,
+          "p90": 3.3
+        },
+        {
+          "date": "2026-12-18",
+          "p10": 0.9,
+          "p50": 2.0,
+          "p90": 3.3
+        },
+        {
+          "date": "2026-12-19",
+          "p10": 0.9,
+          "p50": 2.0,
+          "p90": 3.3
+        },
+        {
+          "date": "2026-12-20",
+          "p10": 0.9,
+          "p50": 2.0,
+          "p90": 3.3
+        }
+      ],
+      "method": "naive_baseline",
+      "backtest": {
+        "mae_model": 0.862,
+        "mae_naive": 0.968,
+        "coverage_80": 0.804,
+        "window": {
+          "start": "2026-09-07",
+          "end": "2026-12-06"
+        },
+        "method_used": "naive_baseline",
+        "naive_kind": "naive_ma7",
+        "outcome": "not_confirmed_out_of_sample",
+        "gain": 0.106,
+        "gain_ci95": [
+          0.057,
+          0.165
+        ],
+        "rule": "model shown only if the whole 95% CIs of (naive MAE - model MAE) and of (naive CRPS - model CRPS) are above 0, and the out-of-sample check confirms it",
+        "model_kind": "count_glm",
+        "half_life_days": 112,
+        "forecast_points": 637,
+        "crps_model": 0.632,
+        "crps_naive": 0.679,
+        "crps_gain": 0.046,
+        "crps_gain_ci95": [
+          0.015,
+          0.09
+        ],
+        "log_score_model": 1.488,
+        "coverage_80_model": 0.92,
+        "coverage_80_naive": 0.804,
+        "count_model": {
+          "family": "poisson",
+          "alpha": 0.0,
+          "dispersion_z": 0.9251223658134056,
+          "train_rows": 2534,
+          "train_weight_half_life_days": 112,
+          "coefficients": {
+            "intercept": 0.2933,
+            "level": 0.9159,
+            "trend": 0.7636,
+            "dow_mon": 0.0243,
+            "dow_tue": -0.0551,
+            "dow_wed": -0.0546,
+            "dow_thu": -0.0297,
+            "dow_fri": -0.0539,
+            "dow_sat": -0.06,
+            "regime_contested": 0.0,
+            "regime_closed": 0.0,
+            "incidents_7d": 0.0
+          },
+          "share": 0.0499
+        },
+        "models_compared": {
+          "count_model": {
+            "mae": 0.862,
+            "coverage_80": 0.92,
+            "crps": 0.632
+          },
+          "naive_ma7": {
+            "mae": 0.968,
+            "coverage_80": 0.804
+          },
+          "naive_last": {
+            "mae": 1.239,
+            "coverage_80": 0.895
+          },
+          "ewma": {
+            "mae": 0.942,
+            "coverage_80": 0.821,
+            "crps": 0.643,
             "half_life_days": 28
           }
         },
         "out_of_sample_check": {
           "tuned_on": {
-            "start": "2026-02-18",
-            "end": "2026-05-19"
+            "start": "2026-02-25",
+            "end": "2026-05-26"
           },
           "chosen_on": {
-            "start": "2026-05-26",
-            "end": "2026-08-24"
+            "start": "2026-06-02",
+            "end": "2026-08-31"
           },
           "scored_on": {
-            "start": "2026-08-31",
-            "end": "2026-11-29"
+            "start": "2026-09-07",
+            "end": "2026-12-06"
           },
-          "chose": "model",
-          "outcome_then": "model_clearly_better",
-          "gain_then": 0.073,
+          "chose": "naive_baseline",
+          "outcome_then": "no_meaningful_difference",
+          "gain_then": 0.068,
           "gain_ci95_then": [
-            0.001,
-            0.153
+            -0.01,
+            0.143
           ],
-          "mae_of_choice": 0.851,
-          "mae_naive": 0.945,
-          "coverage_80_of_choice": 0.945
+          "mae_of_choice": 0.968,
+          "mae_naive": 0.968,
+          "coverage_80_of_choice": 0.804
         },
-        "verdict": "The count model is clearly better than the naive ma7 baseline over 2026-08-31 to 2026-11-29 (gain +0.09 transits/day, 95% CI +0.04 to +0.16); the model is shown. Out-of-sample check: the same rule applied one quarter earlier chose the model, which then had MAE 0.85 vs 0.94 for naive on the most recent window."
+        "verdict": "The count model beat the naive ma7 baseline over 2026-09-07 to 2026-12-06 (gain +0.11 transits/day, 95% CI +0.06 to +0.16), but the out-of-sample check did not confirm it, so the baseline is shown. Out-of-sample check: the same rule applied one quarter earlier chose the naive baseline, which then had MAE 0.97 vs 0.97 for naive on the most recent window."
       }
     },
     "tanker": {
-      "p10": 57.5,
-      "p50": 69.0,
-      "p90": 80.5,
+      "p10": 35.0,
+      "p50": 47.0,
+      "p90": 58.5,
       "daily": [
         {
-          "date": "2026-12-07",
-          "p10": 5.7,
-          "p50": 9.9,
-          "p90": 13.3
+          "date": "2026-12-14",
+          "p10": 2.6,
+          "p50": 6.7,
+          "p90": 10.1
         },
         {
-          "date": "2026-12-08",
-          "p10": 5.7,
-          "p50": 9.9,
-          "p90": 13.3
+          "date": "2026-12-15",
+          "p10": 2.6,
+          "p50": 6.7,
+          "p90": 10.1
         },
         {
-          "date": "2026-12-09",
-          "p10": 5.7,
-          "p50": 9.9,
-          "p90": 13.3
+          "date": "2026-12-16",
+          "p10": 2.6,
+          "p50": 6.7,
+          "p90": 10.1
         },
         {
-          "date": "2026-12-10",
-          "p10": 5.7,
-          "p50": 9.9,
-          "p90": 13.3
+          "date": "2026-12-17",
+          "p10": 2.6,
+          "p50": 6.7,
+          "p90": 10.1
         },
         {
-          "date": "2026-12-11",
-          "p10": 5.7,
-          "p50": 9.9,
-          "p90": 13.3
+          "date": "2026-12-18",
+          "p10": 2.6,
+          "p50": 6.7,
+          "p90": 10.1
         },
         {
-          "date": "2026-12-12",
-          "p10": 5.7,
-          "p50": 9.9,
-          "p90": 13.3
+          "date": "2026-12-19",
+          "p10": 2.6,
+          "p50": 6.7,
+          "p90": 10.1
         },
         {
-          "date": "2026-12-13",
-          "p10": 5.7,
-          "p50": 9.9,
-          "p90": 13.3
+          "date": "2026-12-20",
+          "p10": 2.6,
+          "p50": 6.7,
+          "p90": 10.1
         }
       ],
       "method": "naive_baseline",
       "backtest": {
-        "mae_model": 2.405,
-        "mae_naive": 2.418,
-        "coverage_80": 0.845,
+        "mae_model": 2.289,
+        "mae_naive": 2.348,
+        "coverage_80": 0.849,
         "window": {
-          "start": "2026-08-31",
-          "end": "2026-11-29"
+          "start": "2026-09-07",
+          "end": "2026-12-06"
         },
         "method_used": "naive_baseline",
         "naive_kind": "naive_ma7",
         "outcome": "no_meaningful_difference",
-        "gain": 0.013,
+        "gain": 0.059,
         "gain_ci95": [
-          -0.061,
-          0.116
+          -0.045,
+          0.128
         ],
         "rule": "model shown only if the whole 95% CIs of (naive MAE - model MAE) and of (naive CRPS - model CRPS) are above 0, and the out-of-sample check confirms it",
         "model_kind": "count_glm",
         "half_life_days": 112,
         "forecast_points": 637,
-        "crps_model": 1.673,
-        "crps_naive": 1.766,
-        "crps_gain": 0.093,
+        "crps_model": 1.607,
+        "crps_naive": 1.705,
+        "crps_gain": 0.098,
         "crps_gain_ci95": [
-          0.037,
-          0.167
+          0.028,
+          0.161
         ],
-        "log_score_model": 2.506,
-        "coverage_80_model": 0.87,
-        "coverage_80_naive": 0.845,
+        "log_score_model": 2.466,
+        "coverage_80_model": 0.881,
+        "coverage_80_naive": 0.849,
         "count_model": {
           "family": "poisson",
           "alpha": 0.0,
-          "dispersion_z": 1.1973328499915363,
+          "dispersion_z": 0.9251223658134056,
           "train_rows": 2534,
           "train_weight_half_life_days": 112,
           "coefficients": {
-            "intercept": 0.3647,
-            "level": 0.8973,
-            "trend": 0.7202,
-            "dow_mon": 0.0144,
-            "dow_tue": -0.0611,
-            "dow_wed": -0.0643,
-            "dow_thu": -0.0342,
-            "dow_fri": -0.0485,
-            "dow_sat": -0.0806,
-            "regime_contested": -0.0,
+            "intercept": 0.2933,
+            "level": 0.9159,
+            "trend": 0.7636,
+            "dow_mon": 0.0243,
+            "dow_tue": -0.0551,
+            "dow_wed": -0.0546,
+            "dow_thu": -0.0297,
+            "dow_fri": -0.0539,
+            "dow_sat": -0.06,
+            "regime_contested": 0.0,
             "regime_closed": 0.0,
             "incidents_7d": 0.0
           },
-          "share": 0.3213
+          "share": 0.2999
         },
         "models_compared": {
           "count_model": {
-            "mae": 2.405,
-            "coverage_80": 0.87,
-            "crps": 1.673
+            "mae": 2.289,
+            "coverage_80": 0.881,
+            "crps": 1.607
           },
           "naive_ma7": {
-            "mae": 2.418,
-            "coverage_80": 0.845
+            "mae": 2.348,
+            "coverage_80": 0.849
           },
           "naive_last": {
-            "mae": 3.344,
-            "coverage_80": 0.863
+            "mae": 3.13,
+            "coverage_80": 0.882
           },
           "ewma": {
-            "mae": 2.393,
-            "coverage_80": 0.837,
-            "crps": 1.757,
+            "mae": 2.301,
+            "coverage_80": 0.845,
+            "crps": 1.693,
             "half_life_days": 5
           }
         },
         "out_of_sample_check": {
           "tuned_on": {
-            "start": "2026-02-18",
-            "end": "2026-05-19"
+            "start": "2026-02-25",
+            "end": "2026-05-26"
           },
           "chosen_on": {
-            "start": "2026-05-26",
-            "end": "2026-08-24"
+            "start": "2026-06-02",
+            "end": "2026-08-31"
           },
           "scored_on": {
-            "start": "2026-08-31",
-            "end": "2026-11-29"
+            "start": "2026-09-07",
+            "end": "2026-12-06"
           },
           "chose": "naive_baseline",
           "outcome_then": "no_meaningful_difference",
-          "gain_then": -0.012,
+          "gain_then": -0.049,
           "gain_ci95_then": [
-            -0.385,
-            0.244
+            -0.358,
+            0.258
           ],
-          "mae_of_choice": 2.418,
-          "mae_naive": 2.418,
-          "coverage_80_of_choice": 0.845
+          "mae_of_choice": 2.348,
+          "mae_naive": 2.348,
+          "coverage_80_of_choice": 0.849
         },
-        "verdict": "No meaningful difference between the count model and the naive ma7 baseline over 2026-08-31 to 2026-11-29 (gain +0.01 transits/day, 95% CI -0.06 to +0.12); the simpler baseline is shown. Out-of-sample check: the same rule applied one quarter earlier chose the naive baseline, which then had MAE 2.42 vs 2.42 for naive on the most recent window."
+        "verdict": "No meaningful difference between the count model and the naive ma7 baseline over 2026-09-07 to 2026-12-06 (gain +0.06 transits/day, 95% CI -0.04 to +0.13); the simpler baseline is shown. Out-of-sample check: the same rule applied one quarter earlier chose the naive baseline, which then had MAE 2.35 vs 2.35 for naive on the most recent window."
       }
     }
   },
@@ -933,104 +933,104 @@
   "target_note": "Target series: IMF PortWatch daily transit count (AIS-based). For 5-11 Nov 2026 UKMTO reported 308 Hormuz transits (82 AIS-observed) against PortWatch's 27, so this forecasts the settlement series, not true traffic.",
   "method": "naive_baseline",
   "backtest": {
-    "mae_model": 4.224,
-    "mae_naive": 4.365,
-    "coverage_80": 0.837,
+    "mae_model": 4.027,
+    "mae_naive": 4.182,
+    "coverage_80": 0.84,
     "window": {
-      "start": "2026-08-31",
-      "end": "2026-11-29"
+      "start": "2026-09-07",
+      "end": "2026-12-06"
     },
     "method_used": "naive_baseline",
     "naive_kind": "naive_ma7",
     "outcome": "no_meaningful_difference",
-    "gain": 0.14,
+    "gain": 0.156,
     "gain_ci95": [
-      -0.083,
-      0.406
+      -0.125,
+      0.379
     ],
     "rule": "model shown only if the whole 95% CI of (naive MAE - model MAE) is above 0",
     "model_kind": "count_glm",
     "half_life_days": 112,
     "forecast_points": 637,
-    "crps_model": 2.927,
-    "crps_naive": 3.135,
-    "crps_gain": 0.208,
+    "crps_model": 2.817,
+    "crps_naive": 3.017,
+    "crps_gain": 0.2,
     "crps_gain_ci95": [
-      0.063,
-      0.351
+      0.045,
+      0.346
     ],
-    "log_score_model": 3.055,
-    "coverage_80_model": 0.87,
-    "coverage_80_naive": 0.837,
+    "log_score_model": 3.025,
+    "coverage_80_model": 0.874,
+    "coverage_80_naive": 0.84,
     "count_model": {
       "family": "poisson",
       "alpha": 0.0,
-      "dispersion_z": 1.1973328499915363,
+      "dispersion_z": 0.9251223658134056,
       "train_rows": 2534,
       "train_weight_half_life_days": 112,
       "coefficients": {
-        "intercept": 0.3647,
-        "level": 0.8973,
-        "trend": 0.7202,
-        "dow_mon": 0.0144,
-        "dow_tue": -0.0611,
-        "dow_wed": -0.0643,
-        "dow_thu": -0.0342,
-        "dow_fri": -0.0485,
-        "dow_sat": -0.0806,
-        "regime_contested": -0.0,
+        "intercept": 0.2933,
+        "level": 0.9159,
+        "trend": 0.7636,
+        "dow_mon": 0.0243,
+        "dow_tue": -0.0551,
+        "dow_wed": -0.0546,
+        "dow_thu": -0.0297,
+        "dow_fri": -0.0539,
+        "dow_sat": -0.06,
+        "regime_contested": 0.0,
         "regime_closed": 0.0,
         "incidents_7d": 0.0
       }
     },
     "models_compared": {
       "count_model": {
-        "mae": 4.224,
-        "coverage_80": 0.87,
-        "crps": 2.927
+        "mae": 4.027,
+        "coverage_80": 0.874,
+        "crps": 2.817
       },
       "naive_ma7": {
-        "mae": 4.365,
-        "coverage_80": 0.837
+        "mae": 4.182,
+        "coverage_80": 0.84
       },
       "naive_last": {
-        "mae": 5.863,
-        "coverage_80": 0.827
+        "mae": 5.554,
+        "coverage_80": 0.841
       },
       "ewma": {
-        "mae": 4.257,
+        "mae": 4.039,
         "coverage_80": 0.848,
-        "crps": 3.047,
+        "crps": 2.932,
         "half_life_days": 7
       }
     },
     "out_of_sample_check": {
       "tuned_on": {
-        "start": "2026-02-18",
-        "end": "2026-05-19"
+        "start": "2026-02-25",
+        "end": "2026-05-26"
       },
       "chosen_on": {
-        "start": "2026-05-26",
-        "end": "2026-08-24"
+        "start": "2026-06-02",
+        "end": "2026-08-31"
       },
       "scored_on": {
-        "start": "2026-08-31",
-        "end": "2026-11-29"
+        "start": "2026-09-07",
+        "end": "2026-12-06"
       },
       "chose": "naive_baseline",
       "outcome_then": "no_meaningful_difference",
-      "gain_then": -0.013,
+      "gain_then": -0.046,
       "gain_ci95_then": [
-        -0.85,
-        0.713
+        -0.811,
+        0.735
       ],
-      "mae_of_choice": 4.365,
-      "mae_naive": 4.365,
-      "coverage_80_of_choice": 0.837
+      "mae_of_choice": 4.182,
+      "mae_naive": 4.182,
+      "coverage_80_of_choice": 0.84
     },
-    "verdict": "No meaningful difference between the count model and the naive ma7 baseline over 2026-08-31 to 2026-11-29 (gain +0.14 transits/day, 95% CI -0.08 to +0.41); the simpler baseline is shown. Out-of-sample check: the same rule applied one quarter earlier chose the naive baseline, which then had MAE 4.36 vs 4.36 for naive on the most recent window."
+    "verdict": "No meaningful difference between the count model and the naive ma7 baseline over 2026-09-07 to 2026-12-06 (gain +0.16 transits/day, 95% CI -0.13 to +0.38); the simpler baseline is shown. Out-of-sample check: the same rule applied one quarter earlier chose the naive baseline, which then had MAE 4.18 vs 4.18 for naive on the most recent window."
   },
-  "method_note": "Forecast = the last 7-day average, repeated for 7 days; range from its past errors. A count model showed no clear gain from 2026-08-31 to 2026-11-29, so it is not shown. Forecasts PortWatch's AIS-based count, the series the settlement rules in panel B use; UKMTO's weekly figures are higher, partly because each source counts differently.",
+  "method_note": "Forecast = the last 7-day average, repeated for 7 days; range from its past errors. A count model showed no clear gain from 2026-09-07 to 2026-12-06, so it is not shown. Forecasts PortWatch's AIS-based count, the series the settlement rules in panel B use; UKMTO's weekly figures are higher, partly because each source counts differently.",
   "baseline": {
     "mean_per_day": 74.6,
     "period": "2023-01-01 to 2023-10-31",
