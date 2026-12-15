@@ -30,7 +30,14 @@ jobs:
         run: |
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
       - name: Run pipeline + forecast (restores last good data on failure)
-        run: bash scripts/refresh.sh
+        run: |
+          # PortWatch's ArcGIS quota is shared and resets per minute (429 says "Retry after 60 sec"),
+          # so the script's 1-7 s backoff cannot ride it out. Retry the whole run a minute later.
+          for attempt in 1 2 3 4; do
+            if bash scripts/refresh.sh; then exit 0; fi
+            [ "$attempt" -lt 4 ] && { echo "attempt $attempt failed; waiting 70 s"; sleep 70; }
+          done
+          exit 1
       - name: Commit data if changed
         run: |
           git config user.name "chokepoint-desk-bot"
